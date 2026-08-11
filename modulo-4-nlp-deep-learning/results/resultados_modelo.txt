@@ -1,0 +1,60 @@
+RESULTADOS DISTILBERT + LoRA
+=============================
+
+Métricas generales:
+
+Accuracy: 0.8950
+Precision: 0.8960
+Recall: 0.8950
+F1-Score: 0.8953
+
+
+Matriz de confusión:
+
+              World  Sports  Business  Sci/Tech
+World           442      10        36        12
+Sports            3     487         6         4
+Business         19       5       425        51
+Sci/Tech         11       2        51       436
+
+
+Análisis de errores:
+
+La clase Sports presenta el mejor desempeño, con 487 de 500 ejemplos
+correctamente clasificados.
+
+La clase Business presenta el menor desempeño relativo y concentra las
+principales confusiones con Sci/Tech.
+
+La principal confusión corresponde a Business clasificado como Sci/Tech
+(51 casos) y Sci/Tech clasificado como Business (51 casos).
+
+También se observa confusión entre World y Business, con 36 ejemplos de
+World clasificados como Business.
+
+Las predicciones correctas se encuentran principalmente en la diagonal de
+la matriz de confusión.
+
+
+F1-score por clase:
+
+World: aproximadamente 0.907
+Sports: aproximadamente 0.970
+Business: aproximadamente 0.835
+Sci/Tech: aproximadamente 0.869
+
+La clase con menor F1-score es Business.
+
+
+Conclusión:
+
+DistilBERT + LoRA obtuvo un Accuracy de 89.50% y un F1-Score global de
+89.53%, mostrando un buen desempeño en la clasificación multiclase de
+AG News.
+
+Sports fue la categoría con mejor desempeño, mientras que Business fue
+la categoría con menor F1-score.
+
+Las principales dificultades se encuentran entre Business y Sci/Tech,
+posiblemente debido a la similitud temática entre determinadas noticias
+de ambas categorías.
