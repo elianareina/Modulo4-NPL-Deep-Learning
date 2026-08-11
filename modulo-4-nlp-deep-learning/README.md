@@ -1,6 +1,6 @@
-# Módulo 4 - Clasificación de Texto con DistilBERT + LoRA
+# 🤖 Módulo 4 - Clasificación de Texto con DistilBERT + LoRA
 
-## 1. Descripción del proyecto
+## 📌 1. Descripción del proyecto
 
 Este proyecto corresponde al Módulo 4 de NLP y Deep Learning y tiene como
 objetivo desarrollar un modelo de clasificación automática de textos
@@ -14,7 +14,7 @@ cuatro categorías: World, Sports, Business y Sci/Tech.
 
 ---
 
-## 2. Objetivos
+## 🎯 2. Objetivos
 
 Los principales objetivos del proyecto son:
 
@@ -30,7 +30,7 @@ Los principales objetivos del proyecto son:
 
 ---
 
-## 3. Dataset
+## 📰 3. Dataset
 
 Se utiliza el dataset AG News, un conjunto de noticias clasificadas en cuatro
 categorías:
@@ -48,7 +48,7 @@ necesario para cargar y preparar los datos durante la ejecución.
 
 ---
 
-## 4. Preprocesamiento
+## 🧹 4. Preprocesamiento
 
 El proyecto retoma el conocimiento adquirido en los módulos anteriores
 respecto de limpieza, normalización y preparación de textos.
@@ -66,7 +66,7 @@ se realiza una limpieza agresiva que pueda eliminar información relevante.
 
 ---
 
-## 5. Tokenización
+## 🔤 5. Tokenización
 
 Los textos son procesados mediante el tokenizador correspondiente a
 DistilBERT.
@@ -84,7 +84,7 @@ costo computacional del entrenamiento.
 
 ---
 
-## 6. Modelo DistilBERT
+## 🧠 6. Modelo DistilBERT
 
 DistilBERT es una versión optimizada de BERT diseñada para reducir el costo
 computacional manteniendo gran parte de su capacidad de representación
@@ -99,7 +99,7 @@ el contexto en el que aparece.
 
 ---
 
-## 7. Fine-Tuning con LoRA
+## ⚡ 7. Fine-Tuning con LoRA
 
 Para adaptar DistilBERT al problema específico de clasificación se utiliza
 LoRA (Low-Rank Adaptation).
@@ -116,7 +116,7 @@ memoria durante el entrenamiento.
 
 ---
 
-## 8. Entrenamiento
+## 🚀 8. Entrenamiento
 
 El entrenamiento se realiza sobre el dataset AG News utilizando DistilBERT
 como modelo base y LoRA como técnica de adaptación.
@@ -139,19 +139,19 @@ documentados en el notebook incluido en el repositorio.
 
 ---
 
-## 9. Evaluación
+## 📊 9. Evaluación
 
 El desempeño del modelo se evaluó utilizando Accuracy, Precision, Recall y
 F1-score.
 
 Los resultados obtenidos fueron:
 
-| Métrica | Resultado |
-|---|---:|
-| Accuracy | 89,50% |
-| Precision | 89,60% |
-| Recall | 89,50% |
-| F1-score | 89,53% |
+| 📊 Métrica | 🎯 Resultado |
+|:----------|:------------:|
+| Accuracy | **89,50%** |
+| Precision | **89,60%** |
+| Recall | **89,50%** |
+| F1-score | **89,53%** |
 
 ### Interpretación de las métricas
 
@@ -169,7 +169,7 @@ evaluar el equilibrio entre ambas métricas.
 
 ---
 
-## 10. Matriz de confusión
+## 🔲 10. Matriz de confusión
 
 La matriz de confusión permite analizar el comportamiento del modelo para
 cada una de las cuatro categorías.
@@ -179,12 +179,12 @@ que los valores fuera de la diagonal representan errores de clasificación.
 
 La matriz obtenida fue:
 
-| Categoría real / Predicción | World | Sports | Business | Sci/Tech |
-|---|---:|---:|---:|---:|
-| World | 442 | 10 | 36 | 12 |
-| Sports | 3 | 487 | 6 | 4 |
-| Business | 19 | 5 | 425 | 51 |
-| Sci/Tech | 11 | 2 | 51 | 436 |
+| Real / Predicción | 🌍 World | ⚽ Sports | 💼 Business | 💻 Sci/Tech |
+|:-----------------:|:--------:|:--------:|:-----------:|:-----------:|
+| 🌍 **World**      | 🟩 **442** | 🟥 10 | 🟨 36 | 🟨 12 |
+| ⚽ **Sports**     | 🟥 3 | 🟩 **487** | 🟥 6 | 🟥 4 |
+| 💼 **Business**   | 🟥 19 | 🟥 5 | 🟩 **425** | 🟥 **51** |
+| 💻 **Sci/Tech**   | 🟥 11 | 🟥 2 | 🟥 **51** | 🟩 **436** |
 
 La matriz también se encuentra disponible como imagen en:
 
@@ -192,7 +192,7 @@ La matriz también se encuentra disponible como imagen en:
 
 ---
 
-## 11. Análisis de errores
+## 🔍 11. Análisis de errores
 
 El análisis de la matriz de confusión permite identificar las principales
 dificultades del modelo.
@@ -220,17 +220,17 @@ semánticas con otra categoría.
 
 ---
 
-## 12. F1-score por clase
+## 📈 12. F1-score por clase
 
 El análisis de las predicciones permite observar el desempeño individual
 de cada categoría.
 
-| Clase | F1-score aproximado |
-|---|---:|
-| World | 0,907 |
-| Sports | 0,970 |
-| Business | 0,835 |
-| Sci/Tech | 0,869 |
+| 📰 Clase | 📈 F1-score |
+|:---------|:-----------:|
+| 🌍 World | **0,907** |
+| ⚽ Sports | **0,970** 🏆 |
+| 💼 Business | **0,835** ⚠️ |
+| 💻 Sci/Tech | **0,869** |
 
 La categoría con menor F1-score es **Business**, con un valor aproximado de
 0,835.
@@ -243,7 +243,7 @@ observadas principalmente con Sci/Tech.
 
 ---
 
-## 13. Resultados
+## 🏆 13. Resultados
 
 El modelo DistilBERT ajustado mediante LoRA obtuvo un Accuracy de 89,50% y
 un F1-score global de 89,53%.
@@ -260,7 +260,7 @@ Sci/Tech.
 
 ---
 
-## 14. Conclusiones
+## ✅ 14. Conclusiones
 
 El modelo DistilBERT + LoRA obtuvo un desempeño general satisfactorio,
 alcanzando un Accuracy de 89,50% y un F1-score global de 89,53%.
@@ -291,7 +291,7 @@ F1-score y a las confusiones que presenta principalmente con Sci/Tech.
 
 ---
 
-## 15. Reproducibilidad
+## 🔁 15. Reproducibilidad
 
 Para facilitar la reproducción del proyecto fuera de Google Colab se incluye
 el archivo `requirements.txt` en la raíz del repositorio.
